@@ -7,7 +7,7 @@ I build web applications with **React, TypeScript, Python and FastAPI** and conn
 - 🎓 Qualified application developer (IHK, January 2026); internship at HITeC, the technology transfer center of the Department of Informatics at the University of Hamburg
 - 🤖 Building AI web apps and workflow automation (Claude API, Groq, n8n)
 - ✨ Creative coding: hand- and voice-controlled 3D in the browser ([Aether](https://github.com/elmarAbdullayev/aether))
-- 🏢 Volunteer Microsoft 365 developer: SharePoint Online intranet as code (PowerShell/PnP, SPFx)
+- 🏢 Microsoft 365 developer: SharePoint Online intranet as code (PowerShell/PnP, SPFx)
 - 🔎 Open to junior full-stack, frontend or backend roles – Hamburg or remote
 
 ### Featured projects
